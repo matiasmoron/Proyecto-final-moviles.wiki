@@ -15,5 +15,3 @@
 2. Captura (cambiar ruta)
 3. Archivos
 
-
-## Falta elegir el 8vo plugin
