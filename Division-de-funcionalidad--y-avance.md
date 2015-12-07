@@ -2,10 +2,11 @@
 1. Podómetro (Listo)
 2. QR. (integrar)
 3. Archivos ()
+4. Cámara (falta)
 
 ### Isra
 1. Geolocalizacion (falta)
-2. Cámara (falta)
+2. Idioma
 3. Archivos
 
 
