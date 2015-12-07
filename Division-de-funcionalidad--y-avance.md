@@ -1,17 +1,17 @@
 ### Peña
-1. Podómetro
-2. QR. 
-3. Archivos
+1. Podómetro (Listo)
+2. QR. (integrar)
+3. Archivos ()
 
 ### Isra
-1. Geolocalizacion
-2. Cámara
+1. Geolocalizacion (falta)
+2. Cámara (falta)
 3. Archivos
 
 
 ### Matias
-1. Brújula
-2. Captura
+1. Brújula (listo)
+2. Captura (cambiar ruta)
 3. Archivos
 
 
